@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>棱镜花亭 · Prism Bower</title>
+  <style>
+#splash { position:fixed; inset:0; z-index:9999; display:grid; place-content:center; gap:12px;
+  text-align:center; background:radial-gradient(circle at center,#c2daff25,transparent 65%),#191d34;
+  color:#c2daff; font:15px system-ui,sans-serif; letter-spacing:.1em }
+#splash strong { font: bold 32px serif; letter-spacing:.18em }
+#splash::before { content:"◇"; font-size:44px }
+</style>
+  <script type="module" crossorigin src="/prism-bower-web/assets/index-BcJYTQlF.js"></script>
+  <link rel="stylesheet" crossorigin href="/prism-bower-web/assets/index-DR_9ZbeI.css">
+</head>
+  <body>
+<div id="splash" role="status"><strong>棱镜花亭</strong><span>加载中 · 正在汇聚晨光…</span></div>
+    <div id="app">
+      <canvas id="scene"></canvas>
+
+      <header class="hud-top-left">
+        <div class="title-card">
+          <div class="prism-badge" aria-hidden="true"></div>
+          <div class="title-text">
+            <h1>棱镜花亭</h1>
+            <p>Prism Bower · 八角温室光影微缩箱庭</p>
+          </div>
+        </div>
+        <div class="bio-pills" aria-label="光影响应">
+          <span class="bio-pill" id="pill-flower" title="红光落向花苞催开">
+            <i class="dot dot-red"></i>红光催花
+          </span>
+          <span class="bio-pill" id="pill-shroom" title="蓝光唤醒夜光菇">
+            <i class="dot dot-blue"></i>蓝光醒菇
+          </span>
+          <span class="bio-pill" id="pill-moss" title="开百叶白光照卷苔石">
+            <i class="dot dot-white"></i>白光卷苔
+          </span>
+          <span class="bio-pill" id="pill-secret" title="背面暗镜二次折光照开石缝秘花">
+            <i class="dot dot-violet"></i>折光秘花
+          </span>
+        </div>
+      </header>
+
+      <nav class="hud-top-right" aria-label="视角与控制">
+        <div class="pill-group">
+          <button class="ui-pill active" data-cam="overview">全景</button>
+          <button class="ui-pill" data-cam="closeup">近看花亭</button>
+          <button class="ui-pill" data-cam="mirror">暗镜石缝</button>
+        </div>
+        <button class="ui-pill icon-pill" id="btn-reset" title="重置花亭状态">重置花亭</button>
+        <button class="ui-pill icon-pill" id="btn-audio" title="切换音效">静音</button>
+      </nav>
+
+      <div class="hud-bottom">
+        <div class="status-toast" id="status-toast">左右拨转中央水晶棱镜引导彩斑，或轻点百叶天窗引白光</div>
+        <div class="bottom-bar">
+          <button class="action-chip louver-closed" id="btn-louver">
+            <span class="chip-dot"></span>
+            <span id="louver-label">百叶天窗：关（聚束分光）</span>
+          </button>
+          <span class="hint-text">左键左右拨转棱镜 · 点天窗/拉环开百叶 · 空白处旋转 · 滚轮缩放</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
